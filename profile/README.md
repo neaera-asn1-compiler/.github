@@ -37,8 +37,8 @@ This organiation contains the open source runtime libraries and test tools for t
 - j2735-2024-ts - Complete SAE J2735 (2024) codec in Typescript (UPER, JER, and XER)
 - j2735-2024-kt - Complete SAE J2735 (2024) codec in Kotlin (UPER, JER, and XER)
 - ieee1609-2-2022-ts - Complete IEEE 1609.2 (2022) SCMS codec in TypeScript
-- ieee1609-3-2020-ts - Complete IEEE 1609.3 (2020) WAVE codce in TypeScript
-- The USDOT jpo-asn-pojos project (which include JER and XER codecs for) was made with an earlier version of the compiler.
+- ieee1609-3-2020-ts - Complete IEEE 1609.3 (2020) WAVE codec in TypeScript
+- The USDOT jpo-asn-pojos project (which include JER and XER codecs) was made with an earlier version of the compiler.
 
 ## For more information about getting access to the ASN1JVM compiler contact us at:  
 
