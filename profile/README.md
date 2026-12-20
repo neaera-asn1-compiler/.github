@@ -26,9 +26,9 @@ This organiation contains the open source runtime libraries and test tools for t
 - JER - JSON Encoding Rules
 - XER - XML Encoding Rules
 
-## ASN.1 Features Supported:
+## ASN.1 Features Supported
 
-The ASN1JVM compiler includes a nearly complete implementation of ASN.1 as measured by the open test suit covering all testable clauses of the recommendations.
+The ASN1JVM compiler includes a nearly complete implementation of ASN.1 the ITU-T recommendations as measured by the open test suite, covering all testable clauses of the recommendations.
 
 ![open test suite results for asn1jvm](./results-by-recommendation-overall.svg)
 
