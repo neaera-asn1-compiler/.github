@@ -1,7 +1,5 @@
 ## ASN1JVM is a new ASN.1 compiler by Neaera Consulting.  
 
-The ASN1JVM compiler includes a nearly complete implementation of ASN.1.
-
 This organiation contains the open source runtime libraries and test tools for the compiler.
 
 ## Target languages 
@@ -28,7 +26,9 @@ This organiation contains the open source runtime libraries and test tools for t
 - JER - JSON Encoding Rules
 - XER - XML Encoding Rules
 
-## The level of support of the ASN.1 recommentations is very high:
+## ASN.1 Features Supported:
+
+The ASN1JVM compiler includes a nearly complete implementation of ASN.1 as measured by the open test suit covering all testable clauses of the recommendations.
 
 [OPEN TEST SUITE RESULTS]
 
