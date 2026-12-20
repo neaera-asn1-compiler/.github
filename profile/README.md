@@ -24,7 +24,7 @@ Encodings supported:
 
 The level of support of the ASN.1 recommentations is very high:
 
-[OPEN TEST SUITE RESULTS]
+![open test suite results for asn1jvm](./results-by-recommendation-overall.svg)
 
 For more information about getting access to the ASN1JVM compiler contact us at:  
 

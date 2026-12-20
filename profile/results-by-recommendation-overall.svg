@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="392" viewBox="0 0 660 392" role="img" aria-label="asn1jvm: Clauses of each Recommendation">
+<style>text{font-family:system-ui, -apple-system, "Segoe UI", sans-serif;font-size:12px;fill:#191919}.sub{fill:#666666}.bg{fill:#ffffff}.grid{stroke:#e7e7e7;stroke-width:1}.axis{stroke:#c2c2c2;stroke-width:1}.pass{fill:#0aac23}.uncertain{fill:#fbb315}.fail{fill:#dc3c3d}@media (prefers-color-scheme: dark){text{fill:#efefef}.sub{fill:#9c9c9c}.bg{fill:#191919}.grid{stroke:#303030}.axis{stroke:#474747}.pass{fill:#0aac23}.uncertain{fill:#fbb315}.fail{fill:#dc3c3d}}</style>
+<rect class="bg" width="660" height="392"/>
+<text x="330.0" y="52" text-anchor="middle" style="font-size:15px;font-weight:600">Clauses of each Recommendation</text>
+<text x="330.0" y="26" text-anchor="middle" style="font-size:20px;font-weight:700">asn1jvm</text>
+<text x="330.0" y="74" text-anchor="middle"><tspan class="pass" dx="0" style="font-size:15px">■</tspan><tspan dx="4">pass</tspan><tspan class="uncertain" dx="18" style="font-size:15px">■</tspan><tspan dx="4">uncertain</tspan><tspan class="fail" dx="18" style="font-size:15px">■</tspan><tspan dx="4">fail</tspan></text>
+<text x="12" y="109.0"><title>X.208 </title>X.208 1988 notation</text>
+<text x="12" y="131.0"><title>X.680 </title>X.680 basic notation</text>
+<text x="12" y="153.0"><title>X.681 </title>X.681 information objects</text>
+<text x="12" y="175.0"><title>X.682 </title>X.682 constraints</text>
+<text x="12" y="197.0"><title>X.683 </title>X.683 parameters</text>
+<text x="12" y="219.0"><title>X.690 </title>X.690 BER, CER and DER</text>
+<text x="12" y="241.0"><title>X.691 </title>X.691 PER</text>
+<text x="12" y="263.0"><title>X.693 XER </title>X.693 XER</text>
+<text x="12" y="285.0"><title>X.693 XER encoding instructions </title>X.693 XER encoding instructions</text>
+<text x="12" y="307.0"><title>X.696 </title>X.696 OER</text>
+<text x="12" y="329.0"><title>X.697 JER </title>X.697 JER</text>
+<text x="12" y="351.0"><title>X.697 JER encoding instructions </title>X.697 JER encoding instructions</text>
+<line class="grid" x1="215.5" y1="94" x2="215.5" y2="362"/>
+<text x="215.5" y="378" text-anchor="middle" class="sub" style="font-variant-numeric:tabular-nums">0%</text>
+<line class="grid" x1="280.5" y1="94" x2="280.5" y2="362"/>
+<text x="280.5" y="378" text-anchor="middle" class="sub" style="font-variant-numeric:tabular-nums">25%</text>
+<line class="grid" x1="345.5" y1="94" x2="345.5" y2="362"/>
+<text x="345.5" y="378" text-anchor="middle" class="sub" style="font-variant-numeric:tabular-nums">50%</text>
+<line class="grid" x1="410.5" y1="94" x2="410.5" y2="362"/>
+<text x="410.5" y="378" text-anchor="middle" class="sub" style="font-variant-numeric:tabular-nums">75%</text>
+<line class="grid" x1="475.5" y1="94" x2="475.5" y2="362"/>
+<text x="475.5" y="378" text-anchor="middle" class="sub" style="font-variant-numeric:tabular-nums">100%</text>
+<line class="axis" x1="215.5" y1="94" x2="215.5" y2="362"/>
+<rect class="pass" x="216.5" y="98" width="152.5" height="14"><title>all X.208 1988 notation: 59% pass, weighted by clause</title></rect>
+<rect class="uncertain" x="371.0" y="98" width="20.6" height="14"><title>all X.208 1988 notation: 9% uncertain, weighted by clause</title></rect>
+<path class="fail" d="M393.5,98h79.0a4,4 0 0 1 4,4v6a4,4 0 0 1 -4,4h-79.0z"><title>all X.208 1988 notation: 32% fail, weighted by clause</title></path>
+<text x="483.5" y="109.0" class="sub" style="font-variant-numeric:tabular-nums">14 clauses, 59% pass</text>
+<rect class="pass" x="216.5" y="120" width="249.5" height="14"><title>all X.680 basic notation: 97% pass, weighted by clause</title></rect>
+<rect class="uncertain" x="468.0" y="120" width="1.0" height="14"><title>all X.680 basic notation: &lt;1% uncertain, weighted by clause</title></rect>
+<path class="fail" d="M469.0,120h3.8a3.756638831368051,3.756638831368051 0 0 1 3.756638831368051,3.756638831368051v6.486722337263898a3.756638831368051,3.756638831368051 0 0 1 -3.756638831368051,3.756638831368051h-3.8z"><title>all X.680 basic notation: 3% fail, weighted by clause</title></path>
+<text x="483.5" y="131.0" class="sub" style="font-variant-numeric:tabular-nums">253 clauses, 97% pass</text>
+<rect class="pass" x="216.5" y="142" width="257.9" height="14"><title>all X.681 information objects: &gt;99% pass, weighted by clause</title></rect>
+<path class="uncertain" d="M476.4,142h0.5a0.5,0.5 0 0 1 0.5,0.5v13.0a0.5,0.5 0 0 1 -0.5,0.5h-0.5z"><title>all X.681 information objects: &lt;1% uncertain, weighted by clause</title></path>
+<text x="483.5" y="153.0" class="sub" style="font-variant-numeric:tabular-nums">49 clauses, &gt;99% pass</text>
+<rect class="pass" x="216.5" y="164" width="257.5" height="14"><title>all X.682 constraints: &gt;99% pass, weighted by clause</title></rect>
+<path class="uncertain" d="M476.0,164h0.5a0.5,0.5 0 0 1 0.5,0.5v13.0a0.5,0.5 0 0 1 -0.5,0.5h-0.5z"><title>all X.682 constraints: &lt;1% uncertain, weighted by clause</title></path>
+<text x="483.5" y="175.0" class="sub" style="font-variant-numeric:tabular-nums">25 clauses, &gt;99% pass</text>
+<path class="pass" d="M216.5,186h256.0a4,4 0 0 1 4,4v6a4,4 0 0 1 -4,4h-256.0z"><title>all X.683 parameters: 100% pass, weighted by clause</title></path>
+<text x="483.5" y="197.0" class="sub" style="font-variant-numeric:tabular-nums">22 clauses, 100% pass</text>
+<rect class="pass" x="216.5" y="208" width="254.2" height="14"><title>all X.690 BER, CER and DER: 99% pass, weighted by clause</title></rect>
+<rect class="uncertain" x="472.7" y="208" width="1.0" height="14"><title>all X.690 BER, CER and DER: 1% uncertain, weighted by clause</title></rect>
+<path class="fail" d="M475.7,208h0.5a0.5,0.5 0 0 1 0.5,0.5v13.0a0.5,0.5 0 0 1 -0.5,0.5h-0.5z"><title>all X.690 BER, CER and DER: &lt;1% fail, weighted by clause</title></path>
+<text x="483.5" y="219.0" class="sub" style="font-variant-numeric:tabular-nums">89 clauses, 99% pass</text>
+<rect class="pass" x="216.5" y="230" width="256.3" height="14"><title>all X.691 PER: &gt;99% pass, weighted by clause</title></rect>
+<rect class="uncertain" x="474.8" y="230" width="1.0" height="14"><title>all X.691 PER: &lt;1% uncertain, weighted by clause</title></rect>
+<path class="fail" d="M476.2,230h0.5a0.5,0.5 0 0 1 0.5,0.5v13.0a0.5,0.5 0 0 1 -0.5,0.5h-0.5z"><title>all X.691 PER: &lt;1% fail, weighted by clause</title></path>
+<text x="483.5" y="241.0" class="sub" style="font-variant-numeric:tabular-nums">215 clauses, &gt;99% pass</text>
+<rect class="pass" x="216.5" y="252" width="201.5" height="14"><title>all X.693 XER: 78% pass, weighted by clause</title></rect>
+<rect class="uncertain" x="420.0" y="252" width="27.2" height="14"><title>all X.693 XER: 11% uncertain, weighted by clause</title></rect>
+<path class="fail" d="M449.2,252h23.3a4,4 0 0 1 4,4v6a4,4 0 0 1 -4,4h-23.3z"><title>all X.693 XER: 11% fail, weighted by clause</title></path>
+<text x="483.5" y="263.0" class="sub" style="font-variant-numeric:tabular-nums">14 clauses, 78% pass</text>
+<rect class="pass" x="216.5" y="274" width="28.8" height="14"><title>all X.693 XER encoding instructions: 12% pass, weighted by clause</title></rect>
+<path class="fail" d="M247.3,274h225.2a4,4 0 0 1 4,4v6a4,4 0 0 1 -4,4h-225.2z"><title>all X.693 XER encoding instructions: 88% fail, weighted by clause</title></path>
+<text x="483.5" y="285.0" class="sub" style="font-variant-numeric:tabular-nums">61 clauses, 12% pass</text>
+<rect class="pass" x="216.5" y="296" width="254.3" height="14"><title>all X.696 OER: 99% pass, weighted by clause</title></rect>
+<rect class="uncertain" x="472.8" y="296" width="1.0" height="14"><title>all X.696 OER: 1% uncertain, weighted by clause</title></rect>
+<path class="fail" d="M475.9,296h0.5a0.5,0.5 0 0 1 0.5,0.5v13.0a0.5,0.5 0 0 1 -0.5,0.5h-0.5z"><title>all X.696 OER: &lt;1% fail, weighted by clause</title></path>
+<text x="483.5" y="307.0" class="sub" style="font-variant-numeric:tabular-nums">109 clauses, 99% pass</text>
+<rect class="pass" x="216.5" y="318" width="258.0" height="14"><title>all X.697 JER: &gt;99% pass, weighted by clause</title></rect>
+<path class="fail" d="M476.5,318h0.5a0.5,0.5 0 0 1 0.5,0.5v13.0a0.5,0.5 0 0 1 -0.5,0.5h-0.5z"><title>all X.697 JER: &lt;1% fail, weighted by clause</title></path>
+<text x="483.5" y="329.0" class="sub" style="font-variant-numeric:tabular-nums">60 clauses, &gt;99% pass</text>
+<path class="pass" d="M216.5,340h256.0a4,4 0 0 1 4,4v6a4,4 0 0 1 -4,4h-256.0z"><title>all X.697 JER encoding instructions: 100% pass, weighted by clause</title></path>
+<text x="483.5" y="351.0" class="sub" style="font-variant-numeric:tabular-nums">27 clauses, 100% pass</text>
+</svg>
